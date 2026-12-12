@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuniaKomik — Baca Komik</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="./">DUNIA<span>KOMIK</span></a><nav><a href="#beranda">Beranda</a><a href="#katalog">Daftar Komik</a><a href="admin.html">Admin</a></nav><button id="searchBtn" class="ghost">⌕</button></header>
+<main>
+<section class="hero" id="beranda"><div><p class="eyebrow">DUNIA CERITA, TANPA BATAS</p><h1>Temukan cerita<br><span>favoritmu.</span></h1><p class="muted">Baca komik pilihan dalam bahasa Indonesia.</p><a class="primary" href="#katalog">Jelajahi Komik</a></div><div class="hero-art">漫<br><small>YOUR NEXT STORY</small></div></section>
+<section class="section" id="katalog"><div class="section-head"><div><p class="eyebrow">KOLEKSI</p><h2>Komik Terbaru</h2></div><input id="search" placeholder="Cari judul komik..."></div><div id="catalog" class="grid"><p class="muted">Memuat komik...</p></div></section>
+<section id="detail" class="section hidden"></section>
+<section id="reader" class="section hidden"></section>
+</main>
+<footer>DuniaKomik · Publikasikan hanya komik yang kamu miliki atau yang sudah mendapat izin.</footer>
+</body></html>
